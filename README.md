@@ -2,7 +2,7 @@
 
 A flow for giving a brand-new product a small, working brand before it ships: who it's for, what it promises, its name, how it sounds, how it looks, and the files every build agent reads so the product doesn't drift into looking like every other AI build. It's designed around about one hour of my time, with agents doing the rest.
 
-I built it in October 2026 for products that go from idea to live in about two weeks. A real brand programme doesn't fit in that, and shipping with no brand at all is how AI-built products end up looking the same. [Wireside](https://github.com/alisauskaitelin-pixel/wireside) was the first product through it.
+I built it in October 2026 for products that go from idea to live in about two weeks. A real brand programme doesn't fit in that, and shipping with no brand at all is how AI-built products end up looking the same. [Wireside](https://github.com/linadebese/wireside) was the first product through it.
 
 ---
 
@@ -43,7 +43,7 @@ Step 6 builds one real screen, one email and one post from the files alone, then
 
 **Nothing nobody asked for.** No taglines, sample posts or campaign copy unless they're asked for. A brand book is how it sounds and looks.
 
-**Every public line passes [copy-check](https://github.com/alisauskaitelin-pixel/copy-check)** at 85 or above, plus my own voice rules.
+**Every public line passes [copy-check](https://github.com/linadebese/copy-check)** at 85 or above, plus my own voice rules.
 
 ---
 
